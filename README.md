@@ -75,10 +75,6 @@ Open `showcase_transmissivity.ipynb` from the solweig-transmissivity-example fol
 (with the `solweig-veg` environment as kernel) and run all cells. 
 The inputs are in `example_case/`; the outputs are written to 
 `example_case/output_intermediate/` and `example_case/output_solweig/`.
-Open `showcase_transmissivity.ipynb` from the solweig-transmissivity-example folder 
-(with the `solweig-veg` environment as kernel) and run all cells. 
-The inputs are in `example_case/`; the outputs are written to 
-`example_case/output_intermediate/` and `example_case/output_solweig/`.
 
 The notebook takes you through the steps to setup a simulation.
 
