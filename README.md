@@ -47,7 +47,6 @@ cd solweig-transmissivity-example
 Or without git: on GitHub, choose **Code → Download ZIP** and unzip the folder.
 
 ## Setting up the environment and installing umep-solweig
-## Setting up the environment and installing umep-solweig
 
 The package needs GDAL, which is best installed with conda. 
 I suggest you create a new virtual environment (eg "solweig-veg") to 
