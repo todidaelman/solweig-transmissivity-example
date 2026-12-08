@@ -1,5 +1,4 @@
 # SOLWEIG with per-pixel tree cover transmissivity: example
-# SOLWEIG with per-pixel tree cover transmissivity: example
 
 This repository takes you through the steps to run a simulation 
 using the python implementation of SOLWEIG ([umep-solweig](https://github.com/todidaelman/umep-solweig), 
