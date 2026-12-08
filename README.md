@@ -5,6 +5,15 @@ branch `feat/treecover-transmissivity`) with `vegetationscheme = 2`: a full-pixe
 vegetation shadow and a Lambert-Beer transmissivity per tree, from a tree cover
 raster and a leaf area density per tree id.
 
+## Getting the example
+
+```
+git clone https://github.com/todidaelman/solweig-transmissivity-example.git
+cd solweig-transmissivity-example
+```
+
+Without git: on GitHub, choose **Code → Download ZIP** and unzip the folder.
+
 ## Installation
 
 The package needs GDAL, which is best installed with conda (pip often fails on
@@ -13,7 +22,7 @@ Windows).
 ```
 conda create -n solweig-veg python=3.11
 conda activate solweig-veg
-conda install -c conda-forge gdal scikit-learn matplotlib rasterio
+conda install -c conda-forge gdal scikit-learn matplotlib rasterio jupyter
 
 pip install "git+https://github.com/todidaelman/umep-solweig.git@feat/treecover-transmissivity"
 ```
